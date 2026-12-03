@@ -7,11 +7,11 @@ Let $`\beta`$ be the known inverse temperature, $`N`$ the number of fresh copies
 | Probe transition frequencies | Minimax error |
 | --- | --- |
 | Unrestricted | $`\displaystyle R_N(T)\asymp\max\{N^{-1/2},(1+T/\beta)e^{-\pi T/\beta}\}`$ |
-| Known bandwidth $`B>0`$, fixed positive $`T`$ and $`\beta`$ | See the limit below. |
+| Known bandwidth $`B\gt 0`$, fixed positive $`T`$ and $`\beta`$ | See the limit below. |
 
 ```math
 \lim_{N\to\infty}\frac{\log(1/R_N(T,B))}{\log N/\log\log N}
-=\frac12\operatorname{arsinh}\!\left(\frac{\pi}{\beta B}\right).
+=\frac12\mathrm{arsinh}\!\left(\frac{\pi}{\beta B}\right).
 ```
 
 With unrestricted frequencies, a target error $`\varepsilon`$ requires an evolution cap of order $`\beta\log(1/\varepsilon)`$ even with arbitrarily many shots. The sharp time scale also contains a $`\beta\log\log(1/\varepsilon)/\pi`$ correction. At fixed finite bandwidth the error tends to zero at any positive cap, but it decays more slowly than any inverse power of the copy count.

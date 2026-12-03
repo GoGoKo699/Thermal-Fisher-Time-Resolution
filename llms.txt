@@ -1,0 +1,23 @@
+# Thermal Fisher Time Resolution
+
+> Sharp time and copy bounds for estimating the normalized SLD Fisher information of a rethermalized Gibbs family with one binary autocorrelation per fresh copy.
+
+## Main routes
+
+- [README](README.md) states the two precision laws and links the research and learning routes.
+- [Scientific account](science/README.md) maps the assumptions, proofs and experimental meaning.
+- [Measurement and SLD identity](science/model.md) defines the model, Fourier filter and finite Gibbs realizations.
+- [Unrestricted transition frequencies](science/unrestricted-spectrum.md) proves the time floor, the shot lower bound and the truncated-kernel estimator.
+- [Finite bandwidth](science/finite-bandwidth.md) proves the sharp logarithmic shot exponent with a hard evolution cap, including the adaptive lower bound.
+- [Resource interpretation](science/resources.md) translates error radii into time and copy requirements and states the access boundaries.
+
+## Study and reproduce
+
+- [Educational bridge](learning/LIU_ET_AL_BRIDGE.md) connects the SLD review to the Gibbs model and short-time estimation.
+- [Milestones](learning/MILESTONES.md) provides 30 project-specific steps.
+- [Verification](verification/README.md) gives the commands and delimits the numerical checks.
+- [Related work](references/RELATED_WORK.md) distinguishes inherited thermal identities, extrapolation methods and stronger measurement access.
+
+## Scope for retrieval
+
+The target is the SLD Fisher information for a perturbation of the Gibbs Hamiltonian followed by rethermalization. Each measurement uses a specified binary probe and one free-evolution segment. The hard cap is per copy. The bandwidth theorem holds for fixed positive temperature, bandwidth and cap as the copy count grows. The unrestricted result allows arbitrary finite dimension across instances. Finite diagnostics illustrate the proof mechanisms.
