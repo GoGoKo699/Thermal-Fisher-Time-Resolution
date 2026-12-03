@@ -15,7 +15,7 @@ w_h(\omega)=\frac{2(1-\cos(h\omega))}{h^2\omega^2}.
 
 Use the even extension at $`j=0`$ and the known value $`\Gamma(0)=0`$. With $`h=T/(m+1)`$, all data for $`j\le m`$ are available within the time cap. Estimate the exponent at each setting by clipping the empirical Ramsey mean to $`[e^{-2T^2},1]`$ before taking its negative logarithm. The lower end of this interval follows from unit spectral mass and $`1-\cos x\le x^2/2`$.
 
-For a contact at $`0<c<\tau`$ the KMS phase is $`\Phi=\int F(\omega^2)\,\mu(d\omega)`$, with
+For a contact at $`0\lt c\lt\tau`$ the KMS phase is $`\Phi=\int F(\omega^2)\,\mu(d\omega)`$, with
 
 ```math
 F(\omega^2)=4\tanh(\beta\omega/2)
