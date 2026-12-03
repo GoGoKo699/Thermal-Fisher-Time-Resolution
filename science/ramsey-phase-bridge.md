@@ -30,7 +30,7 @@ Let $`N_{\min}(\varepsilon)`$ be the least shot count that gives additive phase 
 
 ```math
 \log N_{\min}(\varepsilon)
-=\frac{2}{\operatorname{arsinh}(\pi/(\beta B))}\,L\log L+O(L).
+=\frac{2}{\mathrm{arsinh}(\pi/(\beta B))}\,L\log L+O(L).
 ```
 
 The converse uses positive spectra sharing a common atom and matching their low even moments. Moment cancellation keeps the free Ramsey probabilities close at every allowable time, so the same per-shot KL bound applies after every adaptive history. The simple pole keeps the phase difference large enough to match the estimator. At $`\beta=1,B=2\pi,T=1,\tau=0.8,c=0.4`$, the controlled coherence has modulus at least $`e^{-0.32}`$ and $`|\Phi|\le0.64`$ radians, so the principal phase is unambiguous. [Full proof and calibration scope](https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/main/science/finite_shot_phase.md) · [Finite verifier](https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/main/verification/check_finite_shot_phase.py)
