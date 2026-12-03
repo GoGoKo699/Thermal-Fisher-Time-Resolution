@@ -25,6 +25,10 @@ The estimator for unrestricted frequencies samples a truncated real-time thermal
 - [Verification](verification/README.md) for the finite checks and reproduction commands.
 - [Related work](references/RELATED_WORK.md) and [reader guide](llms.txt) for source and claim retrieval.
 
+## Companion result
+
+The same fixed-bandwidth shot law governs prediction of a one-contact thermal backaction phase from free Ramsey trials. A finite difference of the fitted decay exponent gives the weighted cosine moments needed by the estimator. [Ramsey phase bridge](science/ramsey-phase-bridge.md) · [Thermal Markovian Resolution](https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/main/science/finite_shot_phase.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

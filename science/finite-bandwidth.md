@@ -139,3 +139,7 @@ For small target error $`\epsilon`$, inversion of the sharp radius law gives
 
 At fixed positive $`T`$, any finite known bandwidth therefore permits eventual recovery, while the shot requirement grows faster than any power of $`1/\epsilon`$. This bound uses the fresh-copy, binary-correlation interface defined in the [model](model.md).
 
+
+## Transfer to free Ramsey data
+
+In a thermal dephasing experiment, the free binary Ramsey mean is its visibility. A finite difference of its log visibility gives a weighted cosine mean that supports the same polynomial construction. The [one-contact phase bridge](ramsey-phase-bridge.md) gives the transfer identity and the corresponding shot law.
